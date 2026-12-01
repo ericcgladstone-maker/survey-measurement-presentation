@@ -7,7 +7,7 @@
   const NOTES = window.WALKTHROUGH || {}
   const $ = (id) => document.getElementById(id)
   const term = $('term'), log = $('log'), typed = $('typed'), spinner = $('spinner'), latest = $('latest')
-  const speeds = [1, 2, 4]
+  const speeds = [1, 2, 4, 7]
   let speedIdx = 0, playing = true, run = 0, follow = true
   let cur = { scene: 0, beat: -1 } // beat -1 is the question step
   const pace = () => speeds[speedIdx]
